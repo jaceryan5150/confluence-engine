@@ -1,0 +1,23 @@
+symbols:
+  - symbol: ES=F
+    name: E-mini S&P 500
+    intraday: true
+  - symbol: NQ=F
+    name: E-mini Nasdaq 100
+    intraday: true
+  - symbol: TSLA
+    name: Tesla
+    intraday: false
+  - symbol: NVDA
+    name: Nvidia
+    intraday: false
+  - symbol: MAG10
+    name: Mag-10 Composite
+    intraday: false
+    synthetic: true
+  - symbol: CL=F
+    name: Crude Oil
+    intraday: true
+  - symbol: GC=F
+    name: Gold
+    intraday: true

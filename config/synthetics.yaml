@@ -1,0 +1,13 @@
+MAG10:
+  description: "Weighted Mag-10 composite index"
+  components:
+    AAPL:  { divisor: 2.7, weight: 0.15 }
+    AMZN:  { divisor: 2.2, weight: 0.10 }
+    AVGO:  { divisor: 3.5, weight: 0.07 }
+    GOOGL: { divisor: 3.0, weight: 0.14 }
+    META:  { divisor: 6.5, weight: 0.07 }
+    MSFT:  { divisor: 5.0, weight: 0.14 }
+    JPM:   { divisor: 3.2, weight: 0.05 }
+    PLTR:  { divisor: 1.8, weight: 0.05 }
+    NVDA:  { divisor: 1.8, weight: 0.15 }
+    TSLA:  { divisor: 4.5, weight: 0.10 }

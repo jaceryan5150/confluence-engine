@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+:root {
+  /* Silent Street — Terminal Noir */
+  --bg-primary: #06080a;
+  --bg-secondary: #0c0f14;
+  --bg-tertiary: #14171e;
+  --bg-hover: rgba(196, 154, 60, 0.06);
+  --text-primary: #e8e6e3;
+  --text-secondary: #8a8a8a;
+  --text-dim: #4a4a4a;
+  --accent: #c49a3c;
+  --accent-dim: rgba(196, 154, 60, 0.15);
+  --grade-a: #c49a3c;
+  --grade-b: #6a6a6a;
+  --grade-c: #3a3a3a;
+  --border: rgba(255, 255, 255, 0.06);
+  --border-accent: rgba(196, 154, 60, 0.2);
+  --support: #2d8f5e;
+  --resistance: #b84040;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Fira Code', monospace;
+  --font-sans: system-ui, -apple-system, sans-serif;
+}
+
+[data-theme="light"] {
+  --bg-primary: #f5f3f0;
+  --bg-secondary: #eae7e2;
+  --bg-tertiary: #ddd9d3;
+  --bg-hover: rgba(196, 154, 60, 0.08);
+  --text-primary: #1a1a1a;
+  --text-secondary: #5a5a5a;
+  --text-dim: #8a8a8a;
+  --accent: #9a7530;
+  --accent-dim: rgba(154, 117, 48, 0.12);
+  --grade-a: #9a7530;
+  --grade-b: #8a8a8a;
+  --grade-c: #aaa;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-accent: rgba(154, 117, 48, 0.25);
+  --support: #1a7a45;
+  --resistance: #a03030;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.3; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
