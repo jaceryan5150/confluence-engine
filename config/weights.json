@@ -1,0 +1,16 @@
+{
+  "_meta": {
+    "last_updated": null,
+    "sessions_trained": 0
+  },
+  "standard_pivots": 1.0,
+  "camarilla": 1.2,
+  "prior_session": 1.0,
+  "vwap_bands": 1.3,
+  "bollinger": 1.0,
+  "keltner": 1.0,
+  "atr_envelopes": 0.9,
+  "ma_cluster": 0.8,
+  "fibonacci": 1.1,
+  "volume_profile": 1.3
+}
